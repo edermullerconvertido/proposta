@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 280" role="img" aria-label="Convertido Marketing">
+  <defs>
+    <linearGradient id="triGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B43E8"/>
+      <stop offset="100%" stop-color="#241E78"/>
+    </linearGradient>
+    <style>
+      .word { font-family: 'Poppins', 'Arial Black', Arial, sans-serif; font-weight: 800; fill: #ffffff; }
+      .tag  { font-family: 'Poppins', Arial, sans-serif; font-weight: 300; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="260" height="280" rx="22" fill="#0c0b10"/>
+  <text class="word" x="130" y="78"  font-size="68" letter-spacing="-3" text-anchor="middle">con</text>
+  <text class="word" x="138" y="148" font-size="68" letter-spacing="-3" text-anchor="middle">ver</text>
+  <text class="word" x="130" y="218" font-size="68" letter-spacing="-3" text-anchor="middle">tido</text>
+  <path d="M44 92 L104 122 L44 152 Z" fill="url(#triGrad)"/>
+  <text class="tag" x="130" y="258" font-size="30" letter-spacing="3" text-anchor="middle">Marketing</text>
+</svg>
